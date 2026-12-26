@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0189-rotate-array) |
 | [0326-power-of-three](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1352-product-of-the-last-k-numbers](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1352-product-of-the-last-k-numbers) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0189-rotate-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1254-number-of-closed-islands](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1267-count-servers-that-communicate) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0189-rotate-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Counting
