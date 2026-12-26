@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1254-number-of-closed-islands](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1267-count-servers-that-communicate) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/0283-move-zeroes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/DivyanshMishra-2315000780/LeetCode--Daily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Counting
